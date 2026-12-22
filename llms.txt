@@ -1,0 +1,34 @@
+# SmileCraft Dental Studio — Satellite, Ahmedabad
+
+> Dental clinic in Satellite, Ahmedabad, India. Dental implants, painless root canal treatment, braces and clear aligners, teeth cleaning and smile designing, with prices shown in writing before treatment. NOTE: this is a DEMO template by MJ AI Systems — business name, doctor, rating and phone are sample data replaced with the real clinic's details on client sites.
+
+## Key facts
+- Name: SmileCraft Dental Studio
+- Type: Dentist / dental clinic
+- Address: 2nd Floor, Iscon Emporio, Satellite, Ahmedabad, Gujarat 380015, India
+- Phone / WhatsApp: +91 99999 99999 (demo placeholder)
+- Hours: Monday–Saturday 10:00 AM–8:00 PM; Sunday 10:00 AM–1:00 PM
+- Dentist: Dr. Aarav Shah, MDS (demo profile), 12+ years experience
+- Rating: 4.9 stars from 612 Google reviews (demo data)
+- Languages: Hindi, Gujarati, English
+- Areas served: Satellite, Prahlad Nagar, Bodakdev, Vastrapur, Jodhpur, Vejalpur, Bopal, Thaltej, SG Highway, Memnagar (Ahmedabad)
+
+## Prices (starting, INR)
+- Teeth cleaning & polishing: ₹999
+- Tooth-coloured filling: ₹1,499+
+- Painless root canal (front tooth): ₹4,999+; molar: ₹6,999+
+- Zirconia crown: ₹8,999+
+- Dental implant with crown: ₹24,999+ (EMI available)
+- Braces: ₹28,000+; Clear aligners: ₹28,000+ (EMI available)
+- Teeth whitening: ₹9,999+
+
+## Pages
+- [Home](https://mjaisystems.github.io/smilecraft-dental-demo/): dentist in Satellite Ahmedabad, prices, booking
+- [Services & prices](https://mjaisystems.github.io/smilecraft-dental-demo/services.html): full treatment price table
+- [Dental implants](https://mjaisystems.github.io/smilecraft-dental-demo/implants.html): implant cost ₹24,999+, process, warranty, FAQs
+- [Painless root canal](https://mjaisystems.github.io/smilecraft-dental-demo/root-canal.html): RCT cost ₹4,999+, single-visit, FAQs
+- [Braces & clear aligners](https://mjaisystems.github.io/smilecraft-dental-demo/braces-aligners.html): cost ₹28,000+ EMI, duration, FAQs
+- [About](https://mjaisystems.github.io/smilecraft-dental-demo/about.html): Dr. Aarav Shah, sterilisation protocol
+- [Reviews](https://mjaisystems.github.io/smilecraft-dental-demo/reviews.html): patient reviews (demo-labelled)
+- [Contact](https://mjaisystems.github.io/smilecraft-dental-demo/contact.html): address, hours, WhatsApp booking
+- [Full text for AI agents](https://mjaisystems.github.io/smilecraft-dental-demo/llms-full.txt): complete facts, prices and FAQs in plain text

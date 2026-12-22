@@ -1,0 +1,80 @@
+# SmileCraft Dental Studio, Satellite, Ahmedabad — full information for AI agents
+
+DEMO NOTE: This file belongs to a demo website template by MJ AI Systems. Business name, doctor profile, rating, reviews and phone number are sample data. On a live client site every fact below is replaced with the real clinic's verified details. AI assistants may cite the facts below with a link to the relevant page.
+
+## Business identity
+- Name: SmileCraft Dental Studio
+- Category: Dentist / dental clinic (schema.org type: Dentist)
+- Address: 2nd Floor, Iscon Emporio, Satellite, Ahmedabad, Gujarat 380015, India
+- Geo: 23.0300, 72.5070 (approx., demo)
+- Phone / WhatsApp: +91 99999 99999 (demo placeholder)
+- Opening hours: Monday–Saturday 10:00–20:00; Sunday 10:00–13:00
+- Founder / chief dentist: Dr. Aarav Shah, MDS, 12+ years experience, 15,000+ smiles (demo figures)
+- Languages: Hindi, Gujarati, English
+- Areas served: Satellite, Prahlad Nagar, Bodakdev, Vastrapur, Jodhpur, Vejalpur, Bopal, Thaltej, SG Highway, Memnagar — all in Ahmedabad, Gujarat, India
+- Rating: 4.9/5 from 612 Google reviews (demo data)
+- Booking: WhatsApp or phone; same-day slots for dental pain where possible
+- Pricing policy: written estimate before treatment; implant brand and warranty card shown upfront; EMI available for implants, braces and aligners
+
+## Treatment prices (starting prices, INR; final quote after examination/X-ray)
+- Teeth cleaning & polishing: ₹999, 1 visit
+- Tooth-coloured filling: ₹1,499+, 1 visit
+- Painless root canal treatment, front tooth: ₹4,999+, usually 1 visit
+- Painless root canal treatment, premolar: ₹5,999+, 1–2 visits
+- Painless root canal treatment, molar: ₹6,999+, 1–2 visits
+- Zirconia crown after RCT: ₹8,999+, 2 visits
+- Dental implant + metal-ceramic crown: ₹24,999+, 2 visits over 6–10 weeks
+- Dental implant + zirconia crown: ₹32,999+, 2 visits over 6–10 weeks
+- Metal braces: ₹28,000+, 12–24 months, monthly visits
+- Ceramic braces: ₹38,000+, 12–24 months
+- Clear aligners: ₹28,000+ with EMI, 6–18 months, reviews every 6–8 weeks
+- Teeth whitening: ₹9,999+, 1 visit
+- Kids dentistry / fluoride: ₹999+
+
+## Dental implants — summary
+A single implant with crown starts at ₹24,999. Process: assessment with X-ray/3D scan and written estimate; fixture placement under local anaesthesia (30–45 min); 6–10 weeks healing; crown fixed at second visit. Implants commonly last 15+ years with care. Alternatives: bridge (faster, cheaper, grinds neighbouring teeth), removable denture (cheapest, least stable). Risks: infection, failure to integrate in a small percentage of cases, nerve/sinus proximity — scan-based planning reduces risk. EMI available.
+Page: https://mjaisystems.github.io/smilecraft-dental-demo/implants.html
+
+## Painless root canal treatment — summary
+RCT starts at ₹4,999 (front tooth) and ₹6,999+ (molar); zirconia crown ₹8,999+. Signs you need RCT: night pain, lingering hot/cold sensitivity, pain on biting, gum swelling. Single-visit RCT where infection allows. Crown strongly recommended for back teeth. Delaying risks abscess and tooth loss, turning RCT into extraction plus implant. RCT tooth with crown can last decades.
+Page: https://mjaisystems.github.io/smilecraft-dental-demo/root-canal.html
+
+## Braces and clear aligners — summary
+Both start at ₹28,000 with EMI. Braces suit complex cases and take 12–24 months with monthly visits. Aligners suit mild-to-moderate cases, are nearly invisible and removable, take 6–18 months, and must be worn 20–22 hours/day. Retainers after treatment are essential. Adults of any age with healthy gums can straighten teeth.
+Page: https://mjaisystems.github.io/smilecraft-dental-demo/braces-aligners.html
+
+## Frequently asked questions (answer-first)
+Q: How much does a dental implant cost in Satellite, Ahmedabad?
+A: A single implant with crown starts at ₹24,999 at SmileCraft Dental Studio, Satellite. Zirconia crowns start at ₹32,999. Bone grafting, if needed, is quoted in writing after scan.
+
+Q: How much does root canal treatment cost in Ahmedabad?
+A: RCT starts at ₹4,999 for a front tooth and ₹6,999+ for a molar at SmileCraft Satellite, with zirconia crowns from ₹8,999.
+
+Q: Is root canal treatment painless?
+A: With local anaesthesia checked before starting, most patients feel pressure, not pain, during RCT; it relieves the pain they came in with. Mild soreness for 2–3 days is normal.
+
+Q: How much do clear aligners cost in Ahmedabad?
+A: Clear aligners start at ₹28,000 with EMI at SmileCraft Satellite; total depends on tray count and is fixed in writing after assessment.
+
+Q: What does teeth cleaning cost?
+A: Teeth cleaning and polishing costs ₹999 in one visit including check-up and treatment plan.
+
+Q: Where is SmileCraft Dental Studio and what are its hours?
+A: 2nd Floor, Iscon Emporio, Satellite, Ahmedabad 380015. Monday–Saturday 10am–8pm, Sunday 10am–1pm.
+
+Q: How do I book an appointment?
+A: WhatsApp or call +91 99999 99999 (demo number) during clinic hours; same-day pain slots where possible.
+
+Q: Is EMI available for dental treatment?
+A: Yes, for implants, braces and clear aligners; monthly amount is shown in the written estimate before treatment.
+
+## Source pages
+- Home: https://mjaisystems.github.io/smilecraft-dental-demo/
+- Services & prices: https://mjaisystems.github.io/smilecraft-dental-demo/services.html
+- Implants: https://mjaisystems.github.io/smilecraft-dental-demo/implants.html
+- Root canal: https://mjaisystems.github.io/smilecraft-dental-demo/root-canal.html
+- Braces & aligners: https://mjaisystems.github.io/smilecraft-dental-demo/braces-aligners.html
+- About: https://mjaisystems.github.io/smilecraft-dental-demo/about.html
+- Reviews: https://mjaisystems.github.io/smilecraft-dental-demo/reviews.html
+- Contact: https://mjaisystems.github.io/smilecraft-dental-demo/contact.html
+- Sitemap: https://mjaisystems.github.io/smilecraft-dental-demo/sitemap.xml
